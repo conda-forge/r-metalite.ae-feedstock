@@ -3,7 +3,7 @@
 
 package:
   name: r-metalite.ae
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 5681764b0d0a6972f3cfe15d292d8b99b4972efa863dfa92e166668bea978dbd
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
